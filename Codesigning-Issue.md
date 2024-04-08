@@ -15,7 +15,7 @@ If any issues arise during this process, running `pod repo update` before reinst
 
 **For Customers Using Swift Package Manager (SPM):**
 
-1. Begin by removing the Intercom package from your project.
+1. Begin by removing the Intercom package from your project. Please ensure you are using `https://github.com/intercom/intercom-ios-sp`.
 2. In Terminal, execute the following commands to remove caching related to the Intercom framework, which may be causing persistent errors:
 	```
 	rm ~/Library/org.swift.swiftpm/security/fingerprints/intercom-ios-sp*; rm -rf ~/Library/Caches/org.swift.swiftpm/repositories/intercom-ios-sp*
