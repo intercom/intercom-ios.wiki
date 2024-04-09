@@ -15,14 +15,15 @@ If any issues arise during this process, running `pod repo update` before reinst
 
 **For Customers Using Swift Package Manager (SPM):**
 
-1. Begin by removing the Intercom package from your project. Please ensure you are using `https://github.com/intercom/intercom-ios-sp`.
+1. Begin by removing the Intercom package from your project.
 2. In Terminal, execute the following commands to remove caching related to the Intercom framework, which may be causing persistent errors:
 	```
 	rm ~/Library/org.swift.swiftpm/security/fingerprints/intercom-ios-sp*; rm -rf ~/Library/Caches/org.swift.swiftpm/repositories/intercom-ios-sp*
 	```
-3. Re-add the desired version of Intercom via SPM. Note that a "Package Resolution Failed" error might occur. If so, selecting "Add Anyway" will resolve the package correctly and address the issue.
+3. Re-add the desired version of Intercom via SPM. (Please ensure that you are using https://github.com/intercom/intercom-ios-sp instead of https://github.com/intercom/intercom-ios when integrating Intercom as a Swift Package.) 
+Note that a "Package Resolution Failed" error might occur. If so, selecting "Add Anyway" will resolve the package correctly and address the issue.
 
 **For Customers Manually Integrating the SDK:**
 
-- Please re-download the SDK from our [GitHub page](https://github.com/intercom/intercom-ios). Specific versions can be found on [this page](https://github.com/intercom/intercom-ios/tags). 
-- Use the newly downloaded version to replace the existing copy in your project. The updated SDK will have valid signing.
+1. Please re-download the SDK from our [GitHub page](https://github.com/intercom/intercom-ios). Specific versions can be found on [this page](https://github.com/intercom/intercom-ios/tags). 
+2. Use the newly downloaded version to replace the existing copy in your project. The updated SDK will have valid signing.
