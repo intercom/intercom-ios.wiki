@@ -1,7 +1,5 @@
-A certificate used to sign our SDK was accidentally revoked on April 5th, leading to the invalidation of previously released SDK versions. This incident has caused errors during the integration of our SDK. We sincerely apologise for any inconvenience caused.
+As part of our ongoing response to [a supply chain security incident](https://www.intercomstatus.com/us-hosting/incidents/01KQFN6VS6ARP1XBR1K1SBYY59) on April 30, we have identified that the Apple Distribution Certificate used to sign our iOS SDK was potentially exposed. While we have no evidence that this certificate has been misused, we are revoking and replacing it as a precaution. Revoking this will mean that signature checks will fail on your side. 
 
-To address this issue, we have re-signed and updated all impacted versions to address these issues.
- 
 Below are detailed instructions to help you resolve the issue if you are impacted:
 
 **For Customers Integrating via Cocoapods:**
