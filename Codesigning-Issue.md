@@ -1,6 +1,6 @@
 As part of our ongoing response to [a supply chain security incident](https://www.intercomstatus.com/us-hosting/incidents/01KQFN6VS6ARP1XBR1K1SBYY59) on April 30, we have identified that the Apple Distribution Certificate used to sign our iOS SDK was potentially exposed. While we have no evidence that this certificate has been misused, we are revoking and replacing it as a precaution. Revoking this will mean that signature checks will fail on your side. 
 
-This only impacts customers who are **using Intercom iOS SDK version 19.5.6** or later (released April 1, 2026 onwards).
+This only impacts customers who are **using Intercom iOS SDK version [19.5.6](https://github.com/intercom/intercom-ios/releases/tag/19.5.6) or [19.5.7](https://github.com/intercom/intercom-ios/releases/tag/19.5.7)**
 
 - New builds of your app that include the Intercom iOS SDK will fail.
 - CI builds that depend on the Intercom iOS SDK will also fail.
